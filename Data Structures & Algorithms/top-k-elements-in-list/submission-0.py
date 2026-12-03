@@ -17,6 +17,4 @@ class Solution:
                     max_v = v
             del lookup[max_n]
             maxs.append(max_n)
-        return maxs
-
-        
+        return maxs  
